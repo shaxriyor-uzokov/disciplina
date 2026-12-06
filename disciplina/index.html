@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disciplina</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- Sidebar section -->
+      <header class="header-section">
+        <div class="logo-box">
+          <img class="logo" src="./imgs/SH-logo-black.svg" alt="SH logo" />
+          <p class="app-name">DISCIPLINIA</p>
+        </div>
+
+        <div>
+          <nav class="navbar">
+            <a href="#" class="nav-link"
+              ><i class="ri-dashboard-fill"></i> Dashboard</a
+            >
+
+            <a href="#" class="nav-link"
+              ><i class="ri-checkbox-multiple-fill"></i> My Tasks</a
+            >
+
+            <a href="#" class="nav-link"
+              ><i class="ri-seedling-fill"></i> Habits</a
+            >
+
+            <a href="#" class="nav-link"
+              ><i class="ri-bar-chart-2-fill"></i> Statistics</a
+            >
+
+            <a href="#" class="nav-link"
+              ><i class="ri-folder-fill"></i> Documents</a
+            >
+
+            <a href="#" class="nav-link settings"
+              ><i class="ri-settings-3-fill"></i> Settings</a
+            >
+          </nav>
+        </div>
+      </header>
+
+      <main class="sections-box">
+        <!-- Dashboard section -->
+        <section></section>
+
+        <!-- My Tasks section -->
+        <section>
+          <div class="title-box">
+            <h2>Hello, your tasks for today👋</h2>
+
+            <div class="box-right">
+              <button id="search-button" class="search-button">
+                <i class="ri-search-2-line"></i>
+                Search
+              </button>
+
+              <img
+                id="about-img"
+                class="profile-img"
+                src="./imgs/profile.png"
+                alt="Profile Img"
+              />
+            </div>
+          </div>
+
+          <div class="taskss">
+            <div class="tasks-box-right">
+              <div class="add-box">
+                <p>Add a New Task</p>
+
+                <div class="box-input">
+                  <input
+                    type="text"
+                    id="add-new-task"
+                    class="add-task"
+                    placeholder="Enter task name..."
+                  />
+
+                  <button id="add-task-button" class="add-task-button">
+                    <i class="ri-play-list-add-fill"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="task-list">
+                <p>Task List</p>
+
+                <div id="tasks"></div>
+              </div>
+            </div>
+
+            <div class="tasks-box-left">
+              <p>Complated tasks</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Habits section -->
+        <section></section>
+
+        <!-- Statistcs section -->
+        <section></section>
+
+        <!-- Documents section -->
+        <section></section>
+      </main>
+    </div>
+  </body>
+</html>
