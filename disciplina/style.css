@@ -112,11 +112,12 @@ body {
   margin-right: 20px;
 }
 
-.taskss {
+.tasks {
   display: flex;
   gap: 20px;
   box-sizing: border-box;
   margin: 10px 20px;
+  align-items: flex-start;
 }
 
 .tasks-box-right {
@@ -168,6 +169,7 @@ body {
   background-color: #d4d4d4;
   padding: 10px 20px;
   border-radius: 30px;
+  height: 300px;
 }
 
 .tasks-box-left {
@@ -179,4 +181,49 @@ body {
   border-radius: 30px;
   width: 45%;
   flex: 1;
+  height: 442px;
+}
+
+.one-card-title,
+.two-card-title,
+.thri-card-title {
+  font-size: 20px;
+  margin: 15px;
+}
+
+.calendar-box {
+  display: flex;
+  margin: 20px;
+  gap: 20px;
+  justify-content: center;
+}
+
+.data-num {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #d4d4d4;
+  color: #000;
+  padding: 10px;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  flex: 1;
+  transition: 0.4s;
+}
+
+.data-num:hover {
+  color: #fff;
+  background-color: #171717;
+}
+
+.num {
+  font-size: 30px;
+  margin: 0;
+}
+
+.day {
+  margin: 0;
+  font-size: 20px;
 }
