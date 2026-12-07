@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Disciplina</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="tasks.css" />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
@@ -70,9 +71,11 @@
                 src="./imgs/profile.png"
                 alt="Profile Img"
               />
+              <input type="file" id="file-input" accept="image/*" hidden />
             </div>
           </div>
 
+          <!-- Add a New Tasks -->
           <div class="tasks">
             <div class="tasks-box-right">
               <div class="add-box">
@@ -101,6 +104,7 @@
 
             <div class="tasks-box-left">
               <p class="thri-card-title">Completed tasks</p>
+              <div id="completed-tasks"></div>
             </div>
           </div>
 
@@ -167,5 +171,8 @@
         <section></section>
       </main>
     </div>
+
+    <script src="portfolio-img.js"></script>
+    <script src="tasks-input.js"></script>
   </body>
 </html>

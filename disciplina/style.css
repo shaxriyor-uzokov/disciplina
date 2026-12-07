@@ -104,12 +104,14 @@ body {
 }
 
 .profile-img {
-  width: 40px;
-  height: 40px;
+  width: 45px;
+  height: 45px;
   border-radius: 50%;
   border: 1px solid #000;
   padding: 2px;
   margin-right: 20px;
+  object-fit: cover;
+  object-position: 20% 20%;
 }
 
 .tasks {
@@ -170,6 +172,7 @@ body {
   padding: 10px 20px;
   border-radius: 30px;
   height: 300px;
+  overflow-y: auto;
 }
 
 .tasks-box-left {
@@ -182,6 +185,7 @@ body {
   width: 45%;
   flex: 1;
   height: 442px;
+  overflow-y: auto;
 }
 
 .one-card-title,
