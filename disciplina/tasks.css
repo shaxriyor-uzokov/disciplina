@@ -1,4 +1,41 @@
 .task-name {
-  color: green;
+  color: #000000;
   text-decoration: line-through;
+}
+
+.all-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.completed-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 20px;
+  background-color: #aeb3e3;
+  border-radius: 24px;
+}
+
+.task-btn {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.delete-btn,
+.completed-btn,
+.editing-btn,
+.true-btn {
+  color: #fff;
+  background-color: #002cf1;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 12px;
 }
