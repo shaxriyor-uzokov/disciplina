@@ -91,6 +91,12 @@ body {
   margin: 10px;
 }
 
+.date-style {
+  font-size: 20px;
+  font-weight: bold;
+  color: #737373;
+}
+
 .box-right {
   display: flex;
   align-items: center;
@@ -122,6 +128,41 @@ body {
   object-fit: cover;
   object-position: 20% 20%;
 }
+
+.week-days {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.active {
+  color: #fff;
+  background-color: #052659;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.noactive {
+  background-color: #fff;
+  padding: 7px 14px;
+  border-radius: 10px;
+  width: 100px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.noactive:hover {
+  color: #fff;
+  background-color: #405b83;
+}
+
+/* tasks-section */
 
 .tasks {
   display: flex;
@@ -191,7 +232,7 @@ body {
   border-right: 1px solid #000;
   border-bottom: 1px solid #000;
   border-radius: 24px;
-  height: 495px;
+  height: 440px;
   overflow-y: auto;
 }
 
@@ -239,7 +280,7 @@ body {
   background-color: #d4d4d4;
   border-radius: 20px;
   flex: 1;
-  height: 610px;
+  height: 555px;
   overflow-y: auto;
 }
 

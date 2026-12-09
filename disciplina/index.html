@@ -62,7 +62,7 @@
         <section>
           <div class="title-box">
             <h2 class="tasks-section-title">Hello, your tasks for today👋</h2>
-
+            <p id="current-date"></p>
             <div class="box-right">
               <button id="search-button" class="search-button">
                 <i class="ri-search-2-line"></i>
@@ -77,6 +77,11 @@
               />
               <input type="file" id="file-input" accept="image/*" hidden />
             </div>
+          </div>
+
+          <!-- One week -->
+          <div class="calendar">
+            <div class="week-days" id="week-days"></div>
           </div>
 
           <!-- Add a New Tasks -->
@@ -127,5 +132,6 @@
 
     <script src="portfolio-img.js"></script>
     <script src="tasks-input.js"></script>
+    <script src="calendar.js"></script>
   </body>
 </html>
