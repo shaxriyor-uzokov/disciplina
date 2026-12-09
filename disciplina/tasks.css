@@ -1,26 +1,22 @@
 .task-name {
   color: #000000;
-  text-decoration: line-through;
+  font-size: 18px;
+  font-weight: 700;
 }
 
-.all-tasks {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
+.all-tasks,
 .completed-tasks {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .task {
   display: flex;
   justify-content: space-between;
-  padding: 5px 20px;
-  background-color: #aeb3e3;
-  border-radius: 24px;
+  padding: 0px 12px;
+  background-color: #e5e5e5;
+  border-radius: 12px;
 }
 
 .task-btn {
@@ -29,13 +25,45 @@
   align-items: center;
 }
 
-.delete-btn,
+.delete-btn {
+  background-color: #e74c3c;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-weight: bold;
+}
+
 .completed-btn,
 .editing-btn,
 .true-btn {
   color: #fff;
-  background-color: #002cf1;
+  background-color: #052659;
   border: none;
-  padding: 7px 14px;
-  border-radius: 12px;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+.blur-yellow {
+  background-color: #fca311;
+  border: 1px solid #fca311;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  box-shadow: 0 2px 8px rgba(222, 178, 1, 0.8);
+}
+
+.blur-green {
+  background-color: #2e9d74;
+  border: 1px solid #2e9d74;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  box-shadow: 0 2px 8px rgba(29, 146, 68, 0.8);
+}
+
+.name-box {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
 }

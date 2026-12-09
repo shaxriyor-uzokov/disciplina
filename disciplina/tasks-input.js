@@ -11,17 +11,24 @@ function render() {
   allTasks.textContent = "";
   completedTasks.textContent = "";
 
+  allTasks.classList.add("all-tasks");
+  completedTasks.classList.add("completed-tasks");
+
   tasks.forEach(function (task, index) {
     let newTask = document.createElement("div");
     let taskBtn = document.createElement("div");
+    let blurEffect = document.createElement("div");
+    let nameBox = document.createElement("div");
     let taskName = document.createElement("p");
 
     newTask.classList.add("task");
     taskBtn.classList.add("task-btn");
+    nameBox.classList.add("name-box");
+    taskName.classList.add("task-name");
     taskName.textContent = task.matn;
 
     let deleteBtn = document.createElement("button");
-    deleteBtn.innerHTML = '<i class="ri-delete-bin-fill"></i>';
+    deleteBtn.textContent = "Delete";
     deleteBtn.classList.add("delete-btn");
 
     deleteBtn.addEventListener("click", function () {
@@ -38,45 +45,23 @@ function render() {
       render();
     });
 
-    let editingBtn = document.createElement("button");
-    editingBtn.innerHTML = '<i class="ri-edit-fill"></i>';
-    editingBtn.classList.add("editing-btn");
-
-    editingBtn.addEventListener("click", function () {
-      let editInp = document.createElement("input");
-      let trueBtn = document.createElement("button");
-      trueBtn.innerHTML = '<i class="ri-save-fill"></i>';
-      trueBtn.classList.add("true-btn");
-
-      editInp.value = task.matn;
-
-      newTask.after(editInp);
-      editInp.after(trueBtn);
-
-      trueBtn.addEventListener("click", function () {
-        task.matn = editInp.value;
-        render();
-      });
-    });
-
-    newTask.append(taskName);
+    newTask.append(nameBox);
+    nameBox.append(blurEffect, taskName);
 
     if (!task.bajarildi) {
-      taskBtn.append(completedBtn, editingBtn);
+      taskBtn.append(completedBtn);
     }
 
     taskBtn.append(deleteBtn);
     newTask.append(taskBtn);
 
     if (task.bajarildi) {
-      taskName.classList.add("task-name");
+      blurEffect.classList.add("blur-green");
       completedTasks.append(newTask);
     } else {
+      blurEffect.classList.add("blur-yellow");
       allTasks.append(newTask);
     }
-
-    allTasks.classList.add("all-tasks");
-    completedTasks.classList.add("completed-tasks");
   });
 }
 
