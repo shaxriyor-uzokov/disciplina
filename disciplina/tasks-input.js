@@ -14,7 +14,11 @@ function render() {
   allTasks.classList.add("all-tasks");
   completedTasks.classList.add("completed-tasks");
 
-  tasks.forEach(function (task, index) {
+  let natija = tasks.filter(function (task) {
+    return task.sana === window.tanlanganSana;
+  });
+
+  natija.forEach(function (task, index) {
     let newTask = document.createElement("div");
     let taskBtn = document.createElement("div");
     let blurEffect = document.createElement("div");
@@ -31,8 +35,12 @@ function render() {
     deleteBtn.textContent = "Delete";
     deleteBtn.classList.add("delete-btn");
 
+    let aslIndex = tasks.findIndex(function (item) {
+      return item === task;
+    });
+
     deleteBtn.addEventListener("click", function () {
-      tasks.splice(index, 1);
+      tasks.splice(aslIndex, 1);
       render();
     });
 
@@ -73,7 +81,9 @@ addButton.addEventListener("click", function () {
     return;
   }
 
-  tasks.push({ matn: matn, bajarildi: false });
+  sana = window.tanlanganSana;
+
+  tasks.push({ matn: matn, bajarildi: false, sana: sana });
   addTask.value = "";
   render();
 });
