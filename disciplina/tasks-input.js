@@ -3,6 +3,9 @@ const addButton = document.querySelector("#add-task-button");
 const allTasks = document.querySelector("#tasks");
 const completedTasks = document.querySelector("#completed-tasks");
 
+const todayTasks = document.querySelector("#today-tasks");
+const pastTasks = document.querySelector("#past-tasks");
+
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
 function render() {
@@ -18,7 +21,7 @@ function render() {
     return task.sana === window.tanlanganSana;
   });
 
-  natija.forEach(function (task, index) {
+  natija.forEach(function (task) {
     let newTask = document.createElement("div");
     let taskBtn = document.createElement("div");
     let blurEffect = document.createElement("div");
